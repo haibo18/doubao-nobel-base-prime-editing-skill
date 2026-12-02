@@ -1,0 +1,6 @@
+name = "doubao-nobel-base-prime-editing-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
